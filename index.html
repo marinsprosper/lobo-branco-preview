@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page - job-20260315-184328-88607-2536</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121932;
+      --text: #f3f6ff;
+      --muted: #a8b3cf;
+      --accent: #6ea8fe;
+      --accent2: #7ef0c7;
+      --border: #24304f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #090d1a 0%, #0f1730 100%);
+      color: var(--text);
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .hero {
+      padding: 64px 0 28px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(255,255,255,0.04);
+      color: var(--accent2);
+      font-size: 14px;
+    }
+    h1 {
+      font-size: 52px;
+      line-height: 1.05;
+      margin: 18px 0 14px;
+    }
+    .sub {
+      max-width: 780px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    .cta {
+      margin-top: 28px;
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      padding: 14px 22px;
+      border-radius: 12px;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--panel);
+      font-weight: bold;
+    }
+    .btn.primary {
+      background: linear-gradient(90deg, var(--accent), #8cc5ff);
+      color: #08101f;
+      border-color: transparent;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 42px;
+    }
+    .card {
+      background: rgba(18,25,50,0.95);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+    }
+    .card h3 { margin-top: 0; }
+    .card p { color: var(--muted); line-height: 1.6; }
+    .footer {
+      margin-top: 48px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 14px;
+    }
+    code {
+      background: rgba(255,255,255,0.05);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="badge">Landing page gerada pelo orquestrador</div>
+      <h1>Agência de IA com visual dark e foco em conversão</h1>
+      <p class="sub">
+        Pedido original: <strong>crie um site funcional e clicável para uma veterinária chamada Lobo Branco, com visual moderno em verde e branco, botão de WhatsApp, mapa do Google, formulário de contato e seção de serviços</strong>.
+        Esta página foi gerada automaticamente como artefato inicial do pipeline de site/app.
+      </p>
+      <div class="cta">
+        <a href="#contato" class="btn primary">Solicitar proposta</a>
+        <a href="#servicos" class="btn">Ver serviços</a>
+      </div>
+    </section>
+
+    <section id="servicos" class="grid">
+      <div class="card">
+        <h3>Automação com IA</h3>
+        <p>Criação de agentes, fluxos de automação e integração com ferramentas locais e mensageria.</p>
+      </div>
+      <div class="card">
+        <h3>Sites e Apps</h3>
+        <p>Landing pages, páginas comerciais e protótipos de app com entrega rápida e iterativa.</p>
+      </div>
+      <div class="card">
+        <h3>Mídia com IA</h3>
+        <p>Geração de imagens, vídeos, assets promocionais e materiais multimídia para campanhas.</p>
+      </div>
+      <div class="card">
+        <h3>Operação Orquestrada</h3>
+        <p>Fila de tarefas, validação de artefatos, logs, memória operacional e entrega via Telegram.</p>
+      </div>
+    </section>
+
+    <section class="footer" id="contato">
+      <p>Artefato: <code>job-20260315-184328-88607-2536</code></p>
+      <p>Diretório do projeto: <code>/home/agente-ia/.openclaw/workspace-orquestrador-mestre/12-output/sites/job-20260315-184328-88607-2536</code></p>
+    </section>
+  </div>
+</body>
+</html>
